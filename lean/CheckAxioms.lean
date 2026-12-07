@@ -1,0 +1,14 @@
+import InstitutionalBellman.Main
+
+#print axioms InstitutionalBellman.effectiveA_pos
+#print axioms InstitutionalBellman.log_effectiveA_deriv_zero_iff
+#print axioms InstitutionalBellman.effectiveA_le_max
+#print axioms InstitutionalBellman.effectiveA_lt_max_of_ne
+#print axioms InstitutionalBellman.physical_repulsor_floor
+#print axioms InstitutionalBellman.skiba_envelope_u_curve
+#print axioms InstitutionalBellman.fragmentation_bureaucracy_isomorphism
+#print axioms InstitutionalBellman.tauUEquiv_mem_Ico
+#print axioms InstitutionalBellman.tauUEquiv_four_harmonic
+#print axioms InstitutionalBellman.red_queen_budget_rescaling
+#print axioms InstitutionalBellman.red_queen_bellman_identity
+#print axioms InstitutionalBellman.red_queen_shift_unique

@@ -1,0 +1,30 @@
+{
+  "title": "Institutional Traps, Firm Scale, and Red Queen Dynamics (AegisEcon Research Series, Paper 2/4)",
+  "description": "Zero-trust public audit layer (libm-free Rust TCB, pure-stdlib 50-digit Decimal auditor, Lean 4.36.0 InstitutionalBellman formalization, frozen 80/80 certificates, and bilingual ES/EN manuscripts) for Paper 2 of the AegisEcon Research Series.",
+  "creators": [
+    {
+      "name": "Segura, Marcelo",
+      "affiliation": "AegisEcon Research"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "keywords": [
+    "Bellman barriers",
+    "Skiba points",
+    "Institutional U-curve",
+    "Firm fragmentation",
+    "Red Queen dynamics",
+    "CEGIS-LP",
+    "Lean 4",
+    "Interval arithmetic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/lordtiva/aegisecon-paper2-institutional",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
